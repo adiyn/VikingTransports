@@ -1,10 +1,10 @@
-# Projet Viking Transport
+# Viking Transport Project
 
-L'objectif de ce Projet est de concevoir l'identité visuelle, la stratégie de communication et le site web complet de l'entreprise (fictive) **Viking Transport**.
+The goal of this project is to design the visual identity, communication strategy, and full website for the (fictional) company **Viking Transport**.
 
 ---
 
-## L'Équipe (Groupe 1)
+## The Team (Group 1)
 
 * **BAZIN** Clément
 * **CHAMPEIL** Robin
@@ -13,56 +13,57 @@ L'objectif de ce Projet est de concevoir l'identité visuelle, la stratégie de 
 * **GIGUERRE** Aurélien
 * **MARÉCHAL** Nils
 * **POIRIER** Nolan
-* **SCHERRER** Ricky 
+* **SCHERRER** Ricky
 
 ---
 
-## Technologies Utilisées
+## Technologies Used
 
 ```text
-- Frontend : HTML5, CSS3, JavaScript
-- Backend : PHP
-- Base de données : Oracle
-- Outils : Git, GitHub, VSCode, Discord, SQL Developer, Eclipse IDE
+- Frontend: HTML5, CSS3, JavaScript
+- Backend: PHP
+- Database: Oracle
+- Tools: Git, GitHub, VSCode, Discord, SQL Developer, Eclipse IDE
 ```
 
 ---
-## Structure du Projet
 
-Le projet est organisé de manière à séparer les sources de la configuration :
+## Project Structure
+
+The project is organized to separate source files from configuration:
 
 ```text
 viking-transport/
 │
-├── config/                      # CONFIGURATION & CONNEXION DB
-│   └── db.php                   # Connexion PDO à Oracle ou MySQL (uniquement le code de connexion)
+├── config/                       # CONFIGURATION & DB CONNECTION
+│   └── db.php                    # PDO connection to Oracle or MySQL (connection code only)
 │
-├── includes/                    # COMPOSANTS DE MISE EN PAGE (LAYOUT)
-│   ├── header.php               
-│   └── footer.php               
+├── includes/                     # LAYOUT COMPONENTS
+│   ├── header.php
+│   └── footer.php
 │
-├── public/                      # ASSETS STATIQUES (Accessibles par le navigateur)
+├── public/                       # STATIC ASSETS (Accessible by the browser)
 │   ├── gif/
-│   │   └── ...                  # TOUT le design du site (un seul fichier pour l'équipe)
+│   │   └── ...                   # ALL website design (a single file for the team)
 │   ├── js/
-│   │   └── ...                  # scripts js
+│   │   └── ...                   # JS scripts
 │   └── img/
-|       └── ...                  # logos, icônes, cartes du réseau...
+│       └── ...                   # logos, icons, network maps...
 │
-├── src/                         # LOGIQUE MÉTIER & REQUÊTES SQL (Pas de HTML ici !)
-│   ├── lignes_fonctions.php     # Fonctions : getLignes(), getHoraires($ligne), etc.
-│   ├── reservation_fonctions.php# Fonctions : creerReservation(), annulerReservation(), etc.
-│   └── auth_fonctions.php       # Fonctions : verifierIdentifiants(), inscrireClient()
+├── src/                          # BUSINESS LOGIC & SQL QUERIES (No HTML here!)
+│   ├── lignes_fonctions.php      # Functions: getLignes(), getHoraires(\$ligne), etc.
+│   ├── reservation_fonctions.php # Functions: creerReservation(), annulerReservation(), etc.
+│   └── auth_fonctions.php        # Functions: verifierIdentifiants(), inscrireClient()
 │
-├── frontend/    # Là on va créer autant de pages qu'on a besoin
-│   ├── index.php                # page d'accueil
-│   ├── cgu.php                  # mentions légales
-│   ├── reserver.php             # formulaire de réservation
-│   └── connexion.php            # formulaire de connexion
-|   └── ...
+├── frontend/                     # Where we will create as many pages as needed
+│   ├── index.php                 # home page
+│   ├── cgu.php                   # legal notice
+│   ├── reserver.php              # booking form
+│   ├── connexion.php             # login form
+│   └── ...
 │
-└── .gitignore                   # Fichier pour exclure config/db.php (sécurité des mots de passe)
+└── .gitignore                    # File to exclude config/db.php (password security)
 ```
 
 ---
-*Projet réalisé dans le cadre du BUT Informatique à l'IUT Caen site d'Ifs (Semestre 2).*
+*Project completed as part of the Bachelor of Technology in Computer Science (BUT Informatique) at IUT Caen, Ifs campus (Semester 2).*
